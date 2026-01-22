@@ -47,6 +47,7 @@ import Hero from "./components/Hero";
 import AboutBacha from "./components/AboutBacha";
 import Timeline from "./components/Timeline";
 import Gallery from "./components/Gallery";
+import SpeedInsights from "./components/SpeedInsights";
 
 export default function App() {
   const [open, setOpen] = useState(false);
@@ -70,6 +71,8 @@ export default function App() {
       <h1 style={{ textAlign: "center", marginTop: "40vh" }}>
         Welcome bacha ❤️
       </h1>
+
+      <SpeedInsights />
     </>
   );
 }
