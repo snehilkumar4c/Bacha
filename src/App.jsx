@@ -41,6 +41,7 @@
 // }
 
 import { useState } from "react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import Gate from "./components/Gate";
 import Hearts from "./components/Hearts";
 import Hero from "./components/Hero";
@@ -70,6 +71,7 @@ export default function App() {
       <h1 style={{ textAlign: "center", marginTop: "40vh" }}>
         Welcome bacha ❤️
       </h1>
+      <SpeedInsights />
     </>
   );
 }
